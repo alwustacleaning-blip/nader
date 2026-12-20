@@ -1,0 +1,276 @@
+{
+ "title": {
+  "ar": "باب تحت الرمل… وجدّو ما يسمع! 🚪 | جامو ح١٣",
+  "en": "A Door Under the Sand… and Grandpa Can't Hear! 🚪 | Jamo Ep 13"
+ },
+ "guests": {
+  "shok": "جدّو شوكان: صوت عربي مصمم tB1O17ey5QY6nWCma8se | English: Michael Moody PerZoH0r6nxBZXCoIPpv",
+  "dahr": "دحروج: Talya rh16DBXwtscjdPFeMBYf (عربي) | Piku EeQEodFZVtBkjtgK3HBc (English)"
+ },
+ "lines": [
+  {
+   "id": "c01",
+   "who": "qaf",
+   "ar": "[whispering] باب… في الرمل؟",
+   "en": "[whispering] A door… in the sand?"
+  },
+  {
+   "id": "c02",
+   "who": "shok",
+   "ar": "[coughing] أحم… مين يطق؟",
+   "en": "[coughing] Ahem… who's knocking?"
+  },
+  {
+   "id": "c03",
+   "who": "dab",
+   "ar": "[scared] الباب… يتكلم!",
+   "en": "[scared] The door… talks!"
+  },
+  {
+   "id": "c04",
+   "who": "dahr",
+   "ar": "[happy] بيت جدّو! انزلوا… بس انتبهوا للزحليقة!",
+   "en": "[happy] Grandpa's house! Come down… watch the slide!"
+  },
+  {
+   "id": "d01",
+   "who": "jamo",
+   "ar": "السلام عليكم يا جدّو! إحنا أصحاب دحروج!",
+   "en": "Hello, Grandpa! We're Dahrouj's friends!"
+  },
+  {
+   "id": "d02",
+   "who": "shok",
+   "ar": "[cheerful] الدرج؟ إيه… الدرج هناك.",
+   "en": "[cheerful] The stairs? Yes… stairs are over there."
+  },
+  {
+   "id": "d03",
+   "who": "dahr",
+   "ar": "[softly] جدّو ما يسمع زين.",
+   "en": "[softly] Grandpa doesn't hear well."
+  },
+  {
+   "id": "d04",
+   "who": "shok",
+   "ar": "[warmly] تقهوون؟ فيه تمر سكري.",
+   "en": "[warmly] Some coffee? I have sweet dates."
+  },
+  {
+   "id": "d05",
+   "who": "fun",
+   "ar": "[impatient] لا شكراً جدّو، إحنا مستعجلين…",
+   "en": "[impatient] No thanks, Grandpa, we're in a hurry…"
+  },
+  {
+   "id": "d06",
+   "who": "shok",
+   "ar": "هاه؟",
+   "en": "Huh?"
+  },
+  {
+   "id": "d07",
+   "who": "fun",
+   "ar": "[sighing loudly] قلت… مستعجلين!",
+   "en": "[sighing loudly] I said… a hurry!"
+  },
+  {
+   "id": "d08",
+   "who": "jamo",
+   "ar": "[worried] جدّو… الجدار يبكي!",
+   "en": "[worried] Grandpa… the wall is crying!"
+  },
+  {
+   "id": "d09",
+   "who": "shok",
+   "ar": "[calm] الثلج ذاب. كل شتا كذا.",
+   "en": "[calm] The snow melted. Every winter."
+  },
+  {
+   "id": "d10",
+   "who": "shok",
+   "ar": "الماي يمشي في الفلج… ويطلع للنخل.",
+   "en": "The water runs down the channel… to the palms."
+  },
+  {
+   "id": "d11",
+   "who": "jamo",
+   "ar": "بس هالمرة… الماي فوق كل الخطوط!",
+   "en": "But this time… it's above every line!"
+  },
+  {
+   "id": "e01",
+   "who": "shok",
+   "ar": "[slowly] نفتح بوابة الفلج القديمة… خلوني أتذكر وينها.",
+   "en": "[slowly] We open the old channel gate… let me remember where."
+  },
+  {
+   "id": "e02",
+   "who": "fun",
+   "ar": "[whispering] لين يتذكر… بنصير سمك.",
+   "en": "[whispering] By the time he remembers… we'll be fish."
+  },
+  {
+   "id": "e03",
+   "who": "fun",
+   "ar": "هالصخرة تسد الماي… أشيلها ويطلع!",
+   "en": "This rock blocks the water… I'll pull it!"
+  },
+  {
+   "id": "e04",
+   "who": "dahr",
+   "ar": "لا فنّوش! جدّو قال—",
+   "en": "No, Funnoush! Grandpa said—"
+  },
+  {
+   "id": "e05",
+   "who": "saq",
+   "ar": "[proud] أنا أساعد! أنا أساعد!",
+   "en": "[proud] I'm helping! I'm helping!"
+  },
+  {
+   "id": "e06",
+   "who": "fun",
+   "ar": "[shouting] جدّو! الماي! الماي!",
+   "en": "[shouting] Grandpa! The water! The water!"
+  },
+  {
+   "id": "e07",
+   "who": "shok",
+   "ar": "[calm] الشاي؟ لحظة… أجيب الفناجيل.",
+   "en": "[calm] The tea? One moment… I'll get the cups."
+  },
+  {
+   "id": "f01",
+   "who": "dahr",
+   "ar": "[sniffling] العلبة… فيها رسوماتي له.",
+   "en": "[sniffling] The box… has my drawings for him."
+  },
+  {
+   "id": "f02",
+   "who": "dahr",
+   "ar": "من يوم كنت قد البيضة.",
+   "en": "Since I was as small as an egg."
+  },
+  {
+   "id": "f03",
+   "who": "fun",
+   "ar": "[very quiet] أنا… سحبت الصخرة.",
+   "en": "[very quiet] I… pulled the rock."
+  },
+  {
+   "id": "f04",
+   "who": "shok",
+   "ar": "[slowly, clear] لقيتها. أنا حفرت هالفلج… قبل ما تولد أمك يا جامو.",
+   "en": "[slowly, clear] Found it. I dug this channel… before your mom was born, Jamo."
+  },
+  {
+   "id": "f05",
+   "who": "jamo",
+   "ar": "[amazed] إنت حفرته؟!",
+   "en": "[amazed] You dug it?!"
+  },
+  {
+   "id": "f06",
+   "who": "jamo",
+   "ar": "[whispering] هذي… أمي؟",
+   "en": "[whispering] Is that… my mom?"
+  },
+  {
+   "id": "g01",
+   "who": "shok",
+   "ar": "[slowly] البوابة… عند النخلة العوجا… تحت…",
+   "en": "[slowly] The gate… by the crooked palm… under…"
+  },
+  {
+   "id": "g02",
+   "who": "fun",
+   "ar": "[gently] خلّه ياخذ وقته.",
+   "en": "[gently] Let him take his time."
+  },
+  {
+   "id": "g03",
+   "who": "shok",
+   "ar": "تحت الحجر اللي عليه نجمة.",
+   "en": "Under the stone with a star."
+  },
+  {
+   "id": "g04",
+   "who": "qaf",
+   "ar": "[straining] ما… تتحرك!",
+   "en": "[straining] It… won't… move!"
+  },
+  {
+   "id": "g05",
+   "who": "fun",
+   "ar": "[facing him, slowly] جدّو… وش… نسوي؟",
+   "en": "[facing him, slowly] Grandpa… what… do we do?"
+  },
+  {
+   "id": "g06",
+   "who": "shok",
+   "ar": "[smiling] ما تندف… تنلف. مثل غطا الدلة.",
+   "en": "[smiling] Don't push it… turn it. Like a coffee pot lid."
+  },
+  {
+   "id": "g07",
+   "who": "dab",
+   "ar": "[cheering] راح للنخل! راح للنخل!",
+   "en": "[cheering] It's going to the palms! The palms!"
+  },
+  {
+   "id": "h01",
+   "who": "fun",
+   "ar": "[hesitant] جدّو… أنا قلّدت مشيتك… وسحبت الصخرة. آسف.",
+   "en": "[hesitant] Grandpa… I copied your walk… and pulled the rock. Sorry."
+  },
+  {
+   "id": "h02",
+   "who": "dahr",
+   "ar": "[small voice] جدّو مو بطيء… بس يبيك تطالعه وإنت تكلمه.",
+   "en": "[small voice] Grandpa's not slow… he just needs you to face him."
+  },
+  {
+   "id": "h03",
+   "who": "jamo",
+   "ar": "[quietly] وأنا ضحكت… آسف يا جدّو.",
+   "en": "[quietly] And I laughed… sorry, Grandpa."
+  },
+  {
+   "id": "h04",
+   "who": "dahr",
+   "ar": "[shrugging] هذي خربت… أرسم لك غيرها.",
+   "en": "[shrugging] This one's ruined… I'll draw you another."
+  },
+  {
+   "id": "h05",
+   "who": "fun",
+   "ar": "[facing him, slowly] شكراً… يا… جدّو.",
+   "en": "[facing him, slowly] Thank… you… Grandpa."
+  },
+  {
+   "id": "h06",
+   "who": "shok",
+   "ar": "[warmly] سمعتها. كل حرف.",
+   "en": "[warmly] I heard that. Every word."
+  },
+  {
+   "id": "h07",
+   "who": "qaf",
+   "ar": "[very fast] وأنا-بعد-شكراً-جدّو!",
+   "en": "[very fast] Me-too-thanks-Grandpa!"
+  },
+  {
+   "id": "h08",
+   "who": "shok",
+   "ar": "هاه؟",
+   "en": "Huh?"
+  },
+  {
+   "id": "t01",
+   "who": "saq",
+   "ar": "[whispering] البذرة… تحرّكت!",
+   "en": "[whispering] The seed… it moved!"
+  }
+ ]
+}
