@@ -367,7 +367,7 @@ function render(t){
     const br = Math.sin(t*2.2 + c.seed)*2;
     let hy = br + (talking ? -Math.abs(Math.sin(t*9))*4*open : 0);
     ({x,y,s,f,rot,sy,hy} = choreo(name, scene, t, {x,y,s,f,rot,sy,hy}, talking));
-    c.root.setAttribute('transform', `translate(${x},${y}) rotate(${rot}) scale(${s*f},${s*sy})`);
+    const K=1.25; c.root.setAttribute('transform', `translate(${x},${y}) rotate(${rot}) scale(${s*f*K},${s*sy*K})`);
     if(c.head){ const base=c.head.getAttribute('data-b') || c.head.getAttribute('transform'); c.head.setAttribute('data-b',base);
       c.head.setAttribute('transform', base + ` translate(0,${hy})` + (talking? ` rotate(${Math.sin(t*5)*3*open})`:'')); }
     for(const m of c.mouths) m.setAttribute('ry', 2.5 + open*12);
@@ -573,6 +573,8 @@ function sceneFx(scene, t, local, seg){
 }
 
 /* ---------- camera ---------- */
+const CAMLOCK=new Set(['intro','slide','glimpse','aerial','end','t']);
+function camBusy(scene,t){ const b=TL.segments.find(x=>x.type==='beat'&&x.scene===scene&&t>=x.start&&t<x.end&&['silence','lines','burst','wet','tinaway','mapzoom','smile','turn','search','imitate','mapout','stairs','walk','sunset','laugh','melt','creak','popup','warm'].includes(x.action)); return !!b; }
 let CAMS = null;
 function cameraFx(scene, t, seg){
   let cx=640, cy=360, z=1;
@@ -589,6 +591,14 @@ function cameraFx(scene, t, seg){
   if(scene==='gate'){ if(P('smile')>0 && !after(t,'g06','end')) focus(1150,540,2,ease(clamp(P('smile')*2))); }
   if(scene==='aerial'){ z=1+P('aerial')*.1; }
   if(scene==='t'){ focus(980,620,1.6+P('seed2')*.3, ease(clamp(P('seed')))); }
+  if(!CAMLOCK.has(scene) && !camBusy(scene,t)){
+    const lines=TL.segments.filter(x=>x.type==='line'&&x.scene===scene&&x.start<=t+0.4);
+    const cast=CAST[scene]||{};
+    const tgt=l=>{ const c=cast[l.who]; if(!c) return [640,400,1.15]; const xx=clamp(c[0],380,900); return [xx, c[1]-150, 1.55]; };
+    if(lines.length){ const cur=lines[lines.length-1], prev=lines[lines.length-2];
+      const a=prev?tgt(prev):[640,400,1.15], b=tgt(cur); const k=ease(clamp((t-(cur.start-0.4))/0.7));
+      cx=lerp(a[0],b[0],k); cy=lerp(a[1],b[1],k); z=lerp(a[2],b[2],k); }
+  }
   const cam=document.getElementById('cam');
   cam.setAttribute('transform', `translate(640,360) scale(${z}) translate(${-cx},${-cy})`);
 }
