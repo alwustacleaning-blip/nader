@@ -5,7 +5,7 @@ import json, re, subprocess, sys, os, array
 LANG = sys.argv[1]
 HERE = os.path.dirname(os.path.abspath(__file__))
 EP = os.path.dirname(HERE)
-FPS = 24
+FPS = 30
 script = {l['id']: l for l in json.load(open(os.path.join(EP, 'script.json')))['lines']}
 
 # (scene, item). item: line id, or ("beat", seconds, action)

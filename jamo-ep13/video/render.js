@@ -9,13 +9,13 @@ const srv = http.createServer((q, r) => { const f = path.join(dir, decodeURIComp
 (async () => {
   const port = srv.address().port;
   const b = await chromium.launch();
-  const p = await b.newPage({ viewport: { width: 1280, height: 720 } });
+  const p = await b.newPage({ viewport: { width: 1920, height: 1080 } });
   await p.goto(`http://127.0.0.1:${port}/episode.html`);
   const dur = await p.evaluate(l => init(l), lang);
   if (out === '--stills') {
     for (const t of ts) { await p.evaluate(t => render(t), +t); await p.screenshot({ path: `still_${lang}_${t}.png` }); }
   } else {
-    const fps = 24, n = Math.ceil(dur * fps);
+    const fps = 30, n = Math.ceil(Math.min(dur, process.env.MAXSEC ? +process.env.MAXSEC : dur) * fps);
     const ff = spawn('ffmpeg', ['-v','error','-y','-f','image2pipe','-framerate',`${fps}`,'-c:v','mjpeg','-i','-',
       '-c:v','libx264','-preset','medium','-crf','22','-pix_fmt','yuv420p', out], { stdio: ['pipe', 'inherit', 'inherit'] });
     for (let i = 0; i < n; i++) {
